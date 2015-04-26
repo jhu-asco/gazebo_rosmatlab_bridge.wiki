@@ -78,7 +78,7 @@ This will provide some information on the terminal such as
 >__Tip:__ The names of these joints and links, can be found in the left side panel in gazebo under various model names like rccar etc. Try adding another joint or link to the plugin to see if you understand how to load the plugin. 
 
 ## Matlab Setup
-To use the Matlab interface, you have to run MATLAB from the '''matlab_scripts''' folder. To start with, create a convenience class for interacting with Gazebo from Matlab.
+To use the Matlab interface, you have to run MATLAB from the __matlab_scripts__ folder. To start with, create a convenience class for interacting with Gazebo from Matlab.
 
 
     h = GazeboMatlabSimulator; %Creates a Matlab Bridge using a helper class

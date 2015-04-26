@@ -84,7 +84,7 @@ To use the Matlab interface, you have to run MATLAB from the __matlab_scripts__ 
     h = GazeboMatlabSimulator; %Creates a Matlab Bridge using a helper class
 
 
-This class provides various methods to control the gazebo interface. It also shows up the list of links and joints loaded before as
+This class provides various methods to control models in gazebo. It also shows up the list of links and joints loaded before as
 
 
     >> h.AvailableNames{1}

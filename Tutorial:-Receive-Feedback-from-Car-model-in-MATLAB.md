@@ -64,7 +64,7 @@ Similar to link data, the joint data is the data of all the joints mentioned in 
 
 Notice that since we applied torque to rear wheels they have large non zero angular velocity and the angle should be interpreted as modulo 2*pi.
 
-__Previous__:[controlling-rccar-from-MATLAB][previous_tutorial]<div align="right" >__Next:__[Visualing-Trajectories-in-GAZEBO](https://github.com/jhu-asco/gazebo_rosmatlab_bridge/wiki/Tutorial:-Visualing-Trajectories-in-GAZEBO)</div>:
+__Previous__:[controlling-rccar-from-MATLAB][previous_tutorial]<div align="right" >__Next:__[Visualing-Trajectories-in-GAZEBO](https://github.com/jhu-asco/gazebo_rosmatlab_bridge/wiki/Tutorial:-Visualing-Trajectories-in-GAZEBO)</div>
 
 
 [previous_tutorial]: https://github.com/jhu-asco/gazebo_rosmatlab_bridge/wiki/Tutorial:-Controlling-rccar-from-MATLAB

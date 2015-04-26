@@ -1,4 +1,3 @@
-# Controlling a Car model in Gazebo
  __Description:__ This tutorial covers basics of controlling a car model in Gazebo from MATLAB using the Gazebo-MATLAB Bridge in [here](https://git.lcsr.jhu.edu/ggarime1/gazebo_rosmatlab_bridge)
 
 __keywords:__ Gazebo, MATLAB

@@ -26,7 +26,7 @@ Next we apply a torque of 1 Nm to rear wheel joints for 1 second and get the sta
     [LinkData, JointData] = h.Step(1.0,u);%Simulate the trajectory for 1 second with u as the torque
 
 ### Understanding Link Data
-The LinkData obtained in the above process is a cell of rigid body states of all the links mentioned in the __tutorial.world__ from [previous tutorial][previous_tutorial]. In our case, we mentioned only one link i.e the car body link. The output of the LinkData can be deciphered using below code
+The LinkData obtained in the above process is a cell of rigid body states of all the links mentioned in the __tutorial.world__ from the previous [section](https://github.com/jhu-asco/gazebo_rosmatlab_bridge/wiki/Tutorial:-Controlling-rccar-from-MATLAB#loading-car-model-in-gazebo). In our case, we mentioned only one link i.e the car body link. The output of the LinkData can be deciphered using below code
 
     >> LinkData =        
 

@@ -1,67 +1,77 @@
- __Description:__ This tutorial shows how to receive joint states and link states during simulaton from Gazebo
+ __Description:__ This tutorial shows how to plot trajectories in Gazebo
 
-> __Prerequisites:__ [Controlling car model from MATLAB][previous_tutorial]
+  __Prerequisites:__ [Controlling car model from MATLAB][previous_tutorial]
 
 __keywords:__ Gazebo, MATLAB
 
 <!---
 Add a table of contents here
 -->
-# Load model in Gazebo
-Run Gazebo world file from [previous tutorial][previous_tutorial].
+## Starting Gazebo
+We modify the gazebo world file from [previous_tutorial](https://github.com/jhu-asco/gazebo_rosmatlab_bridge/wiki/Tutorial:-Controlling-rccar-from-MATLAB#loading-car-model-in-gazebo) as:
 
+    <?xml version="1.0"?>
+    <sdf version="1.4">
+      <world name="default">
+        <!-- Ground Plane with visual plugin -->
+        <include>
+          <uri>model://ground_plane_with_visual_plugin</uri>
+        </include>
+      </world>
+    </sdf>
 
-    gazebo tutorial.world
+We load a modified version of ground plane from gazebo added with our visual plugin. The visual plugin is usually added to some static object at global origin. You can look at the model [here](https://github.com/jhu-asco/gazebo_rosmatlab_bridge/blob/master/models/ground_plane_with_visual_plugin/model.sdf) on how to load the visual plugin. In particular this is an extract of the code where plugin is added:
 
-## Feedback from Joints and Links
+     ...
+     <visual name="visual">
+        <cast_shadows>false</cast_shadows>
+        <!-- Add Visual plugin here -->
+        <plugin name="trajectory_visualizer" filename="libtrajectory_visualizer.so"/>
+        <geometry>
+     ...
+
+> __Self Check:__ Try adding the visual plugin to Gas Station model from Gazebo. You have to modify the model.sdf file usually located in ~/.gazebo/models/gas_station/model-1_x.sdf
+
+## Plotting Trajectories
 We start by creating the bridge between Matlab and Gazebo.
 
     h = GazeboMatlabSimulator; %Creates a Matlab Bridge using a helper class
 
-Next we apply a torque of 1 Nm to rear wheel joints for 1 second and get the state of joints at the end of the 1 second:
+Next we create a visual marker to plot in Gazebo
 
-    h.ActuatedJoints = [1;3];% The rear wheel joints
-    u = [1;1]; %Torques to be applied
-    [LinkData, JointData] = h.Step(1.0,u);%Simulate the trajectory for 1 second with u as the torque
+    markerinfo = MarkerInfo;%Convenience class to store information about the trajectory being published
+    markerinfo.color = [0;0;1;1];%Blue Color is provided as RGBA. A does not matter for now. The numbers should be between 0 and 1
+    markerinfo.id = 1;%Unique id to mark the trajectory. This is used to add/modify points to previous trajectories
 
-### Understanding Link Data
-The LinkData obtained in the above process is a cell of rigid body states of all the links mentioned in the __tutorial.world__ from the previous [section](https://github.com/jhu-asco/gazebo_rosmatlab_bridge/wiki/Tutorial:-Controlling-rccar-from-MATLAB#loading-car-model-in-gazebo). In our case, we mentioned only one link i.e the car body link. The output of the LinkData can be deciphered using below code
+Finally we show various actions that can be taken with the visual plugin in the below code. Run each block of code separately to see different trajectories pop up in Gazebo.
+    
+    theta = 0:0.01:2*pi;%Angles    
+    points = [cos(theta); sin(theta); (1/(2*pi))*theta];%Creating a Helix of pitch = 1
+    h.PublishTrajectory(points,markerinfo);
 
-    >> LinkData =        
+    %Publish a different trajectory:
+    markerinfo.id = 2;%Change id
+    markerinfo.color = [0;1;1;0.5];
+    points(1:2,:) = points(1:2,:)+0.5; %Shift by 0.5 m
+    h.PublishTrajectory(points,markerinfo); %Republish a new trajectory
 
-    [1x1 MatlabRigidBodyState]
+    %Add Points to existing trajectory:
+    markerinfo.id = 1;%Choose 1st trajectory
+    markerinfo.action = markerinfo.ADD;%Add points to existing trajectory
+    points = [cos(theta); sin(theta); 2*theta];%Add another loop to the helix
+    h.PublishTrajectory(points,markerinfo);
+    
+    %Delete existing trajectory:
+    markerinfo.id = 2;%Choose second trajectory
+    markerinfo.action = markerinfo.DELETE;%Delete action selected
+    h.PublishTrajectory([],markerinfo);
 
-    >> LinkData{1}
-    MatlabRigidBodyState with properties:
+    %Modify existing trajectory
+    markerinfo.id = 1; %Choose first trajectory
+    markerinfo.action = markerinfo.MODIFY; %Modify existing trajectory
+    points = [cos(theta);sin(theta); ones(1,length(theta))]; %Circle
+    h.PublishTrajectory(points,markerinfo);
 
-    position: [3x1 double]
-    orientation: [4x1 double]
-    linearvelocity: [3x1 double]  
-    angularvelocity: [3x1 double]     
+> __Self Check:__ Try publishing a trajectory in the shape of ellipse in Gazebo.
 
-    >> LinkData{1}.position           
-    0.9526                                
-    -0.0099                                  
-    0.0490                                       
-
-    >> LinkData{1}.linearvelocity                
-    1.9013                                           
-    -0.0404                                             
-    -0.0057                                                
-
-    >> LinkData{1}.angularvelocity                         
-    0.0037                                                     
-    -0.0101                                                       
-    -0.0361   
-
-### Understanding Joint Data
-Similar to link data, the joint data is the data of all the joints mentioned in the __tutorial.world__ file. In our case we mentioned four joints in total. Hence the output is 2X4 matrix where each column gives the joint position and joint velocity. 
-
-    JointData =
-
-       19.1124   -0.0058   18.9936   -0.0038
-       38.1564    0.0410   37.9543   -0.0088
-
-Notice that since we applied torque to rear wheels they have large non zero angular velocity and the angle should be interpreted as modulo 2*pi.
-
-[previous_tutorial]: https://github.com/jhu-asco/gazebo_rosmatlab_bridge/wiki/Tutorial:-Controlling-rccar-from-MATLAB
+[previous_tutorial]: https://github.com/jhu-asco/gazebo_rosmatlab_bridge/wiki/Tutorial:-Receive-Feedback-from-Car-model-in-MATLAB

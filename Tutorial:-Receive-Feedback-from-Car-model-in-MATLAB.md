@@ -56,7 +56,7 @@ The LinkData obtained in the above process is a cell of rigid body states of all
     -0.0361   
 
 ### Understanding Joint Data
-Similar to link data, the JointData is the data of all the joints mentioned in the __tutorial.world__ file. In our case we mentioned four joints in total. Hence the output is 2X4 matrix where each column gives the joint position and joint velocity. 
+Similar to link data, the joint data is the data of all the joints mentioned in the __tutorial.world__ file. In our case we mentioned four joints in total. Hence the output is 2X4 matrix where each column gives the joint position and joint velocity. 
 
     JointData =
 

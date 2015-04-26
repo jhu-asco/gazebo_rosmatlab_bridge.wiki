@@ -155,6 +155,4 @@ Finally to test the servo, you can give commands to servo in a similar fashion t
 
 >__Self Check:__ Try attaching a velocity servo to joints 1 and 3 (driving wheels) and move the car in a circle at constant velocity
 
-
-
-<div align="right" > __Next__: [Receive-Feedback-from-Car-model-in-MATLAB](https://github.com/jhu-asco/gazebo_rosmatlab_bridge/wiki/Tutorial:-Receive-Feedback-from-Car-model-in-MATLAB) </div>
+__Next__: [Receive-Feedback-from-Car-model-in-MATLAB](https://github.com/jhu-asco/gazebo_rosmatlab_bridge/wiki/Tutorial:-Receive-Feedback-from-Car-model-in-MATLAB)

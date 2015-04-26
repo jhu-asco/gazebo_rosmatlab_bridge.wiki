@@ -105,7 +105,9 @@ The initial position of the car model can be set anywhere in Gazebo World from M
     modelstate.linearvelocity(1) = 1;%Initial velocity 
 
 
-The members of the model state are self explanatory. One thing to note is that, the velocities are written in body frame. Finally to set the model at this new state we run this command
+The members of the model state are self explanatory. One thing to note is that, the velocities are written in body frame. 
+
+Finally to set the model at this new state we run this command
 
 
      h.SetModelState('Unicycle',modelstate);%Set the model state. Joints are not modified.
@@ -129,7 +131,7 @@ To apply a torque to a joint from MATLAB, first we pick the joints to be actuate
     h.Step(1.0,u);%Simulate the trajectory for 1 second with u as the torque
 
 
-Similar result can be achieved by controlling the steering wheels(2,4) as well.
+> __SelfCheck:__ Similar result can be achieved by controlling the steering wheels(2,4) as well.
 
 ### Attaching Servos to joints 
 To attach a servo to steering wheels we run the following line

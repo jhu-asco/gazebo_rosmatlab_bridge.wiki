@@ -1,6 +1,6 @@
  __Description:__ This tutorial shows how to receive joint states and link states during simulaton from Gazebo
 
-> __Prerequisites:__ [Controlling car model from MATLAB][previous_tutorial]
+__Prerequisites:__ [Controlling car model from MATLAB][previous_tutorial]
 
 __keywords:__ Gazebo, MATLAB
 

@@ -34,7 +34,7 @@ The pendulum has two joints "upper_joint", "lower_joint". We are interested in c
 For running trajectory optimization, we need three things:
 - Trajectory generation function for a given initial state and controls
 - Cost function to get the cost of a generated trajectory
-- Optimization function to produce new improved controls that minimize the cost function
+- Optimization algorithm to produce new improved controls that minimize the cost function (__lsqnonlin__)
 
 The trajectory generation function is shown here:
      

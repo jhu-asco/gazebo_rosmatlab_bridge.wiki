@@ -74,5 +74,5 @@ Finally we show various actions that can be taken with the visual plugin in the 
 
 > __Self Check:__ Try publishing a trajectory in the shape of ellipse in Gazebo.
 
-__Previous:__ [Receive-Feedback-from-Car-model-in-MATLAB][previous_tutorial]
+__Previous:__ [Receive-Feedback-from-Car-model-in-MATLAB][previous_tutorial]<div align="right" >__Next:__[Trajectory Optimization Direct Shooting](https://github.com/jhu-asco/gazebo_rosmatlab_bridge/wiki/Tutorial4:-Trajectory-Optimization-Direct-Shooting)</div>
 [previous_tutorial]: https://github.com/jhu-asco/gazebo_rosmatlab_bridge/wiki/Tutorial2:-Receive-Feedback-from-Car-model-in-MATLAB

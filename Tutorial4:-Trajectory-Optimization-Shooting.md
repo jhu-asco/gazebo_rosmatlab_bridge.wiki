@@ -1,6 +1,7 @@
  __Description:__ This Tutorial covers setting up a trajectory optimization for a double pendulum and finding the optimal trajectory using Gauss Newton Direct Shooting method.
 
 __Prerequisites:__ [Receive Feedback from Car model][previous_tutorial]
+
 __keywords:__ Gazebo, MATLAB, GN Shooting, Optimization
 
 <!---

@@ -67,7 +67,7 @@ After installing the main components, if __PQP__ is installed, you can run  "sou
 
 Further Documentation:
 -------------------
-Lookup [__docs/documentation.pdf__](https://github.com/jhu-asco/gazebo_rosmatlab_bridge/blob/master/docs/documentation.pdf)  . Also Checkout [Tutorials](https://github.com/jhu-asco/gazebo_rosmatlab_bridge/wiki/Tutorial:-Controlling-rccar-from-MATLAB)
+Lookup [documentation.pdf](https://github.com/jhu-asco/gazebo_rosmatlab_bridge/blob/master/docs/documentation.pdf)  . Also Checkout [Tutorials](https://github.com/jhu-asco/gazebo_rosmatlab_bridge/wiki/Tutorial:-Controlling-rccar-from-MATLAB)
 
 Matlab Documentation:
 -------------------------

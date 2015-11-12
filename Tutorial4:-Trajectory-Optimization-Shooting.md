@@ -8,7 +8,7 @@ __keywords:__ Gazebo, MATLAB, GN Shooting, Optimization
 Add a table of contents here
 -->
 
-## Loading model in Gazebo
+### Loading model in Gazebo
 We use a different model "double pendulum" to setup the optimization. Create a world file called tutorial.world with the following content:
 
     <?xml version="1.0"?>

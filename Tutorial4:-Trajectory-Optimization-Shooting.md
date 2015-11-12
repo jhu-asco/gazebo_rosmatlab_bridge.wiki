@@ -30,7 +30,7 @@ We use a different model "double pendulum" to setup the optimization. Create a w
     </sdf>
 The pendulum has two joints "upper_joint", "lower_joint". We are interested in controlling these joints to move the pendulum from one configuration to another.
 
-## Matlab Setup
+### Preparation for Optimization
 For running trajectory optimization, we need three things:
 - Trajectory generation function for a given initial state and controls
 - Cost function to get the cost of a generated trajectory
@@ -79,7 +79,7 @@ The cost function for GN shooting is a quadratic cost and the optimization expec
 We set a cost on the control effort for the joints; joint velocities along the trajectory and final state of the arm using a cost function shown here: 
 ![Lqr_Cost](http://flyingmanipulators.lcsr.jhu.edu/wp-content/uploads/2015/11/lqr_cost.png)
 
-## Setting up Gauss Newton Shooting Method in MATLAB 
+### Setting up GN Shooting Method in MATLAB 
 We have all the necessary ingredients to call the __lsqnonlin__ function in MATLAB. The code needed to call the lsqnonlin function is as follows:
 
     %%%Setup the Optimization Problem

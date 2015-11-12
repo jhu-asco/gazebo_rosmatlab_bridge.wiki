@@ -8,7 +8,7 @@ __keywords:__ Gazebo, MATLAB
 Add a table of contents here
 -->
 ## Starting Gazebo
-We modify the gazebo world file from [previous_tutorial](https://github.com/jhu-asco/gazebo_rosmatlab_bridge/wiki/Tutorial:-Controlling-rccar-from-MATLAB#loading-car-model-in-gazebo) as:
+We modify the gazebo world file from [previous_tutorial](https://github.com/jhu-asco/gazebo_rosmatlab_bridge/wiki/Tutorial1:-Controlling-rccar-from-MATLAB#loading-car-model-in-gazebo) as:
 
     <?xml version="1.0"?>
     <sdf version="1.4">

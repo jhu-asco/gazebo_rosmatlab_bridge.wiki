@@ -90,6 +90,6 @@ We have all the necessary ingredients to call the __lsqnonlin__ function in MATL
 
 The complete code for running this tutorial is provided in [arm_shooting.m](https://github.com/jhu-asco/gazebo_rosmatlab_bridge/blob/master/matlab_scripts/arm_shooting.m) which should be run with matching gazebo world [file](https://github.com/jhu-asco/gazebo_rosmatlab_bridge/blob/master/worlds/scene1.world)
 
-__Next__: [Receive Feedback from Car model](https://github.com/jhu-asco/gazebo_rosmatlab_bridge/wiki/Tutorial2:-Receive-Feedback-from-Car-model-in-MATLAB)
+__Previous__: [Receive Feedback from Car model](https://github.com/jhu-asco/gazebo_rosmatlab_bridge/wiki/Tutorial2:-Receive-Feedback-from-Car-model-in-MATLAB)
 
 [previous_tutorial]: https://github.com/jhu-asco/gazebo_rosmatlab_bridge/wiki/Tutorial2:-Receive-Feedback-from-Car-model-in-MATLAB

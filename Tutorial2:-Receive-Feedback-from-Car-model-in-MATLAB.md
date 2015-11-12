@@ -67,4 +67,4 @@ Notice that since we applied torque to rear wheels they have large non zero angu
 __Previous__:[controlling-rccar-from-MATLAB][previous_tutorial]<div align="right" >__Next:__[Visualing-Trajectories-in-GAZEBO](https://github.com/jhu-asco/gazebo_rosmatlab_bridge/wiki/Tutorial:-Visualing-Trajectories-in-GAZEBO)</div>
 
 
-[previous_tutorial]: https://github.com/jhu-asco/gazebo_rosmatlab_bridge/wiki/Tutorial:-Controlling-rccar-from-MATLAB
+[previous_tutorial]: https://github.com/jhu-asco/gazebo_rosmatlab_bridge/wiki/Tutorial1:-Controlling-rccar-from-MATLAB

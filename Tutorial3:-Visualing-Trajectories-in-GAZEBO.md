@@ -75,4 +75,4 @@ Finally we show various actions that can be taken with the visual plugin in the 
 > __Self Check:__ Try publishing a trajectory in the shape of ellipse in Gazebo.
 
 __Previous:__ [Receive-Feedback-from-Car-model-in-MATLAB][previous_tutorial]
-[previous_tutorial]: https://github.com/jhu-asco/gazebo_rosmatlab_bridge/wiki/Tutorial:-Receive-Feedback-from-Car-model-in-MATLAB
+[previous_tutorial]: https://github.com/jhu-asco/gazebo_rosmatlab_bridge/wiki/Tutorial3:-Receive-Feedback-from-Car-model-in-MATLAB
